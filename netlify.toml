@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+# Programar la función diaria a las 08:00 UTC (~10:00 Europa/Madrid en verano)
+[functions."checkExpirations"]
+  schedule = "0 8 * * *"
